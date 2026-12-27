@@ -1,0 +1,23 @@
+# Per-installation secrets (incl. headers added to the vendor sketch)
+OneHomeLocalConfig.h
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.h
+# Firmware and local build products can contain credentials
+*.bin
+*.elf
+*.hex
+*.map
+*.uf2
+build/
+.build/
+.pio/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
